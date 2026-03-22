@@ -1,0 +1,728 @@
+{
+  "name": "pac2-2025-2",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-7075df026053",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": [
+    "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCqnzaeMn5uFxEAkG917XwNy+xwwZlsUy86pLZzgXMyO7X3EVIyEv6/LbgR9mXYZOtzDJHPecVi5H+lSy2jFGwXaacGAhcjg3XQQevKoaBW2g45WI38Bjnxm8hACRo/5aoY80ResYIOdtvAoLiUOGe9x74lUsUVT7iv9DSuyMlVI6CeZkqzcMaAu7fKSfIvl40YmgW1lC3OKANGIT5LLL6310PfuBZsQHh2Ye/F2q3bOgL8NSJ/dp7Ml6mvLLwyCwqHlxATWB7V2vUHOokEKo15HOqC/maugeht486b1gEKrMpL1oZsBrEBAs5MkHfYGNqfmY07crI83F2VnF6N4/ez8eP8EJoBj/99rZMX6Ish04Bw8MmTfppBZKrhaVFGNq9e6YSgjd6mFNmZkX/GO89CSd9TCFMdqYJYyc+3YmnHRL4AWgO/er9Ja/K2X6R6Dw2lo4PXRWfyspN7HAhZkZV2c1Uaxx3MyOC1fmvzou7b3uBEEpb40lOijEGVL7q2780=",
+    "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDK7C0Y0+S14M1Kaz2tXm9tcQvNE6Urhj9cjUPoKFZLux+D81/ptkU+HmQp9czAMPHu2blzClvJnq+IIOv20AO2raUHtn7zzPlF62lU8tbCBQUm6WNKEm1zLEuihkrC6TKoxPu6MWl6RzCsQodXJ6UIDluvIG12R+wgqsPGVoRAMfHFObkVDOJyYOU00yQxWJKr5GJVLbxb4e+vgY29+HxbE+CsGo9QaT88emZSPxkTxjp6qshwYRwoz9oR3Ai0CXkkrDbw1j3KFxwv9EoOoxrxWldW7ytMnSxH4fzIO07EP0iph+iHfkitbnnH2Q8JwwGn5NmKieuPrhniXgeSRgqrYdWeWkniXSH+IpIZHbojRB0DFZZfKJ7+94rcpMjKgie9Kv8X8TFZuD9kPRNDWljoxxT31Pr7jrIZ9IlieYyhccTQhpMZdA9JOVuvX824EUxSDM6sjAxQFn3BZmqH3bIShOVuBMN5j8nWgZuvKchQdDeiVAxVH11RxNRFCC+iX7iHN72sWy7DRPVfVrr3wTZDtx5yokILtlgd3ikHssq5dGF0M6q1ff7769sCd3QSdNMX04VxRPpSCownfi6YdkKjedZU6db/41O7k3QhaUmQu1cKJ6G4jyRDwp3cooS7ymyMjDRD10bcyxkHaLXPIjlpem/eD7PJ6oPxcUmPE88tsw==",
+    "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCrNNRvXqLqgzLt/RnlXU5HGKIjhQWlW5hr0OCJz8zMR9TeraWe+pOehLlzhJQ4Nd9SF/7mekT2jQitbv47Nrb9p2FRAnoxRVWuGXc+tPsa8tlZnV9cVZ7EBaxRU27xBmU0bfLI8u08/atsCsri30nPoZj0MvGMLHDnp++FA+3NM/3WNOdv+eJ06H0KNmW8swq/tzkWbX+OmxCG3FDs9l0Q1mcMVePHwCy1AwClkcd3bOpIcvQ6h49wBlTwoKK8tmcbuT62wkN2AWEcYwTHgul1P0JTtUbYylX+q5lBqMcZm0YWJMY2idyGHLyOCPNaV+YdiegvnIqyKLfiUEQ3nyUQK9KpiNQs2xFZ5TUg26wzZpvAyzRpLYlycw3L6Rc82fKxO60ZgZsmvtzYEga8Cp+KMMdOhbzBxn5rRy1pTp7CgVFLldEL9i2HBzaJEqwbsC5DdjzxoU0wYUq/jvBfGY8wutQHp2txCaMGUOA/GEYPUuzKQRFj5JgKwYkMxZ0oock="
+  ],
+  "nodes": {
+    "host11": {
+      "index": "0",
+      "shortname": "host11",
+      "longname": "clab-pac2-2025-2-host11",
+      "fqdn": "host11.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host11",
+      "kind": "linux",
+      "image": "ghcr.io/peretuset/alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.21",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::a",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host11",
+        "clab-node-longname": "clab-pac2-2025-2-host11",
+        "clab-node-name": "host11",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "host"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host12": {
+      "index": "1",
+      "shortname": "host12",
+      "longname": "clab-pac2-2025-2-host12",
+      "fqdn": "host12.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host12",
+      "kind": "linux",
+      "image": "ghcr.io/peretuset/alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.22",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::9",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host12",
+        "clab-node-longname": "clab-pac2-2025-2-host12",
+        "clab-node-name": "host12",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "host"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host13": {
+      "index": "2",
+      "shortname": "host13",
+      "longname": "clab-pac2-2025-2-host13",
+      "fqdn": "host13.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host13",
+      "kind": "linux",
+      "image": "ghcr.io/peretuset/alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.23",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host13",
+        "clab-node-longname": "clab-pac2-2025-2-host13",
+        "clab-node-name": "host13",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "host"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host14": {
+      "index": "3",
+      "shortname": "host14",
+      "longname": "clab-pac2-2025-2-host14",
+      "fqdn": "host14.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host14",
+      "kind": "linux",
+      "image": "ghcr.io/peretuset/alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.24",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host14",
+        "clab-node-longname": "clab-pac2-2025-2-host14",
+        "clab-node-name": "host14",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "host"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host15": {
+      "index": "4",
+      "shortname": "host15",
+      "longname": "clab-pac2-2025-2-host15",
+      "fqdn": "host15.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host15",
+      "kind": "linux",
+      "image": "ghcr.io/peretuset/alpine:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.25",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/host15",
+        "clab-node-longname": "clab-pac2-2025-2-host15",
+        "clab-node-name": "host15",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "host"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "ssh": {
+      "index": "5",
+      "shortname": "ssh",
+      "longname": "clab-pac2-2025-2-ssh",
+      "fqdn": "ssh.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/ssh",
+      "kind": "linux",
+      "image": "netreplica/graphite",
+      "mgmt-net": "",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.100",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::c",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/ssh",
+        "clab-node-longname": "clab-pac2-2025-2-ssh",
+        "clab-node-name": "ssh",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-hide": "yes"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "0.0.0.0",
+          "host-port": 8080,
+          "port": 80,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "::",
+          "host-port": 8080,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "vyos01": {
+      "index": "6",
+      "shortname": "vyos01",
+      "longname": "clab-pac2-2025-2-vyos01",
+      "fqdn": "vyos01.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos01",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.31",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::d",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos01",
+        "clab-node-longname": "clab-pac2-2025-2-vyos01",
+        "clab-node-name": "vyos01",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos02": {
+      "index": "7",
+      "shortname": "vyos02",
+      "longname": "clab-pac2-2025-2-vyos02",
+      "fqdn": "vyos02.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos02",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.32",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos02",
+        "clab-node-longname": "clab-pac2-2025-2-vyos02",
+        "clab-node-name": "vyos02",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos11": {
+      "index": "8",
+      "shortname": "vyos11",
+      "longname": "clab-pac2-2025-2-vyos11",
+      "fqdn": "vyos11.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos11",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.11",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos11",
+        "clab-node-longname": "clab-pac2-2025-2-vyos11",
+        "clab-node-name": "vyos11",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos12": {
+      "index": "9",
+      "shortname": "vyos12",
+      "longname": "clab-pac2-2025-2-vyos12",
+      "fqdn": "vyos12.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos12",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.12",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::e",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos12",
+        "clab-node-longname": "clab-pac2-2025-2-vyos12",
+        "clab-node-name": "vyos12",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos13": {
+      "index": "10",
+      "shortname": "vyos13",
+      "longname": "clab-pac2-2025-2-vyos13",
+      "fqdn": "vyos13.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos13",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.13",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos13",
+        "clab-node-longname": "clab-pac2-2025-2-vyos13",
+        "clab-node-name": "vyos13",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos14": {
+      "index": "11",
+      "shortname": "vyos14",
+      "longname": "clab-pac2-2025-2-vyos14",
+      "fqdn": "vyos14.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos14",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.14",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::b",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos14",
+        "clab-node-longname": "clab-pac2-2025-2-vyos14",
+        "clab-node-name": "vyos14",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    },
+    "vyos15": {
+      "index": "12",
+      "shortname": "vyos15",
+      "longname": "clab-pac2-2025-2-vyos15",
+      "fqdn": "vyos15.pac2-2025-2.io",
+      "group": "",
+      "labdir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos15",
+      "kind": "vyosnetworks_vyos",
+      "image": "ghcr.io/peretuset/vyos:latest",
+      "mgmt-net": "",
+      "mgmt-intf": "eth0",
+      "mgmt-ipv4-address": "172.20.20.15",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::8",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-git-branch": "main",
+        "clab-git-hash": "9996653",
+        "clab-mgmt-net-bridge": "br-7075df026053",
+        "clab-node-group": "",
+        "clab-node-kind": "vyosnetworks_vyos",
+        "clab-node-lab-dir": "/home/pere/xng-uoc/pac2-2025-2/clab-pac2-2025-2/vyos15",
+        "clab-node-longname": "clab-pac2-2025-2-vyos15",
+        "clab-node-name": "vyos15",
+        "clab-node-type": "",
+        "clab-owner": "pere",
+        "clab-topo-file": "/home/pere/xng-uoc/pac2-2025-2/pac2-2025-2.yml",
+        "containerlab": "pac2-2025-2",
+        "graph-icon": "router"
+      },
+      "port-bindings": []
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:6f:5e:a8",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos02",
+        "interface": "eth6",
+        "mac": "aa:c1:ab:3d:66:ca",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:bf:38:85",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos11",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:18:1a:4f",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:b9:98:7a",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos12",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:c6:00:21",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:0e:d2:d5",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos13",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:e2:cd:4e",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:38:e5:80",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos14",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:ed:20:b2",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos01",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:76:ef:31",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos15",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:2a:8c:4a",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos02",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:d5:18:1b",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos11",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:5f:e1:2a",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos02",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:f1:8a:51",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos12",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:d0:53:a5",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos02",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:18:07:05",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos13",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:29:2e:f1",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos02",
+        "interface": "eth4",
+        "mac": "aa:c1:ab:2e:f8:85",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos14",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:32:3b:12",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos02",
+        "interface": "eth5",
+        "mac": "aa:c1:ab:ad:c7:e0",
+        "peer": "z"
+      },
+      "z": {
+        "node": "vyos15",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:10:ac:f5",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos11",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:d7:35:9d",
+        "peer": "z"
+      },
+      "z": {
+        "node": "host11",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:1d:a4:61",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos12",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:5f:ac:c0",
+        "peer": "z"
+      },
+      "z": {
+        "node": "host12",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:bb:47:17",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos13",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:73:20:32",
+        "peer": "z"
+      },
+      "z": {
+        "node": "host13",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:08:b5:72",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos14",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:e7:7c:bc",
+        "peer": "z"
+      },
+      "z": {
+        "node": "host14",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:40:22:e9",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "vyos15",
+        "interface": "eth3",
+        "mac": "aa:c1:ab:f2:dd:4f",
+        "peer": "z"
+      },
+      "z": {
+        "node": "host15",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:1f:2e:b1",
+        "peer": "a"
+      }
+    }
+  ]
+}

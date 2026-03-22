@@ -1,0 +1,88 @@
+interfaces {
+    ethernet eth0 {
+        description "Management Interface"
+    }
+    loopback lo {
+    }
+}
+pki {
+    certificate self {
+    certificate "MIID2jCCAsKgAwIBAgICBnowDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCVVMxCTAHBgNVBAcTADEVMBMGA1UEChMMY29udGFpbmVybGFiMQkwBwYDVQQLEwAxGzAZBgNVBAMTEnBhYzItMjAyNS0yIGxhYiBDQTAeFw0yNjAyMTUxNTU5MjJaFw0yNzAyMTUxNTU5MjJaMFoxCzAJBgNVBAYTAlVTMQkwBwYDVQQHEwAxFTATBgNVBAoTDGNvbnRhaW5lcmxhYjEJMAcGA1UECxMAMR4wHAYDVQQDExV2eW9zMTMucGFjMi0yMDI1LTIuaW8wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDTPhnVWXgz334jk5KoxQtJliNYhDj+XJ0f6mWnR4JfBMDftGfr7GS7nkp8s/UHlZyGdQGcG9YHWVCdqOpdYjysp7SZuAjyTy2kWWEk7CoxZLD8q6DID8CQchgQtwJHHAi2R2lMrhw6u95aTvxu8voMyrDDY1HaFADccIX480VzbcQmm0712bLcUL19ccfnSGjy0wsKCH+ToSNOObpvu9/KHMWZ3fbxbBHSlDlAlPx/0+ER+UwQrZmmvHlNvRAGvCHZ3+a8MA+Ycr2dPHariDw15Iicz0a6KpMLe1iXeJ4VwgpBB+y2Ec+JFv2ucDbYOYhJ5G76jjb67Mh7x/b9XJrlAgMBAAGjgawwgakwDgYDVR0PAQH/BAQDAgWgMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATAOBgNVHQ4EBwQFAQIDBAYwHwYDVR0jBBgwFoAUjE9q6Msb+fic6mSXmchL3NyMve8wRwYDVR0RBEAwPoIGdnlvczEzghdjbGFiLXBhYzItMjAyNS0yLXZ5b3MxM4IVdnlvczEzLnBhYzItMjAyNS0yLmlvhwSsFBQNMA0GCSqGSIb3DQEBCwUAA4IBAQCpFu04r4K/VjI28wXnCu+FuvuPUxpPC0NuTw50vFOkVEGMsPC/TPabNmxIrFsNie99yNJTQryuy1VM1DnK9KmNF64L8DIM2xGO7jB1NZfmEW3CdSbsSHYXS4MEC1yJ5F/FPUxaPemzFoKuTMxnN2a9BLtvyYTIqsY9sMVZ0FIEzA9r8aKRxyfPTU2QsKzUQY1ToLY9DYO6r/1d4g8PpiAt4Uh2LxE4Vd+ydC9ehaxJ0ldpdKtNzUrhZBq/eql1Fhd/Ta+/kZWSo1eA6Q0mYD3HDaNd++l9Gc5BGLLjgBHHU9Wj4gT/pOgf8xMBK6R0y8/SlsEq2oYZoJXZgt+P+zwM"
+        private {
+        key "MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDTPhnVWXgz334jk5KoxQtJliNYhDj+XJ0f6mWnR4JfBMDftGfr7GS7nkp8s/UHlZyGdQGcG9YHWVCdqOpdYjysp7SZuAjyTy2kWWEk7CoxZLD8q6DID8CQchgQtwJHHAi2R2lMrhw6u95aTvxu8voMyrDDY1HaFADccIX480VzbcQmm0712bLcUL19ccfnSGjy0wsKCH+ToSNOObpvu9/KHMWZ3fbxbBHSlDlAlPx/0+ER+UwQrZmmvHlNvRAGvCHZ3+a8MA+Ycr2dPHariDw15Iicz0a6KpMLe1iXeJ4VwgpBB+y2Ec+JFv2ucDbYOYhJ5G76jjb67Mh7x/b9XJrlAgMBAAECggEACusSHsA0bEny6m0oOWeQgR8szdhtBwihE73jvypSXLg8LSkqmJEWq8kvWb6wvXxII32iCwA3/G1As3AVnPoE33pTkAETxU0Ts4OYd8tqat8kyV/S5u7u1F3GofveNvAGAJXe+sL3sTl18VOqdyRBNFli8Cu5VqeOBoFyYJRXqfLnEJ/5DkD6iSXS1YDCsDJawxnlZxoF9sJJ11yGxNmEHiB77vMEXt17tY9Va3I+B2k0XEUHWZ1VSr4++3vfcc1yhbh4GVihJoDHAyPaBvHZoWdyQ/DKg+FZLoFi1YFY5gZdiWy4YrgdID6nOIe9zaq/rN++4ZZwsiUolPsFtN+kwQKBgQDgb7kMEKHn7CYXpXW95jvFB3T7jN9o3pwAjDXSK4rU+NRibU1q6y//spGqDNU1Yn5kJLipjcyGnuPQNO80i/CZlXpH2pbflybJcFUaFDNWhRey93UUTPMyVjR5AtuWo/0qe5hQSng1BNUQkXT6px1HjwuRcPNX0KHM6pxnyJ/rrQKBgQDw813geo2JYRmRsNEMGSefunIGWCv7FotDLlzs8uanL3R3+ZrtUwfUbUUxh7bMe0HBPI1l5r0VCky3Etg3dGEY4ZHfCKQiNw/IJW6atFypylBPkhOGQ8+odzYlPotQWMivnsWuTGzS+EH3dAWwkpyUZT0L/cp2hjQ0Y7QZEFvTGQKBgCqTBvdS8GOeWFuD96HeWtg1YeuV/YtXLyCreEo2GE/uI9vIADeYBbLrnNY1OPy3gmJc1OrVC0c+PNjyMa42HZ4EzP10acpgUetEc+BOlK6E8MnyRzNipX+W+r053Y3l7dBxQaN5fPQRxpkt/pLNwLAiYn9kfcTavtawapsFY9DBAoGBAKrhDXy7rVD2ifmm2jqoRE+lHGSfd2F01YLpiIGKqkV7BDBp1pPkxLLEY8QCqYNPDo0KcoUIJKSdT1auiKSbZpkMsDTqneyd/BVHZq9UpjrL/jTQNgSMZuLk2IOFXau3q2vRQASisrLT2YSyxa45683aFndAn6t69d8Jrpnv3g9RAoGBAJLvhhwZDqaKlyI/qmTDOop4z0ybNO1jIBktJQBUt7LoDvzehNFzlYHgfjwyQZZbAg9umzYL9y8InSqFdm6djUpX0hCbVtbHkQ6J4emD5nC+Cjq4hsUCcJCxq7P6oqdTTVG0eiunhtRRJ4Yljg2Cpb0qoFDzMMxPdLBkpThuBnlp"
+        }
+    }
+    ca clab {
+    certificate "MIIDizCCAnOgAwIBAgICB+MwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCVVMxCTAHBgNVBAcTADEVMBMGA1UEChMMY29udGFpbmVybGFiMQkwBwYDVQQLEwAxGzAZBgNVBAMTEnBhYzItMjAyNS0yIGxhYiBDQTAeFw0yNjAyMTUxNTU5MjFaFw0yNzAyMTUxNTU5MjFaMFcxCzAJBgNVBAYTAlVTMQkwBwYDVQQHEwAxFTATBgNVBAoTDGNvbnRhaW5lcmxhYjEJMAcGA1UECxMAMRswGQYDVQQDExJwYWMyLTIwMjUtMiBsYWIgQ0EwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCwIcZpCY3KTRnuIdjlLYNKq9ELB8SwktUzbRfvuahJBoStzuhtVyG/4gqGBlFgdO56LqdX//1OjxWJVVTiiA/+Hrml1GlkdPFn1KXgYxoW17pZ7crV7ci2JbRTUZ/6TlIZAGQ1/VzurwwOiTaVPY5TpS2EEszutvIkyivMgdaROJ9ZSC29mzMUCOH2oqKcfQKe6pIC3k0YvLjaYRlXKV/rHPzRyuUIiCIGnT70rd1a1cgLSBdR1K1y7JNbfZIK42ZVku0sMd+taxbSVpIprXqk+TZTmrefP8HR7j+q3HgNZv36xyQ867hsZqXIXRuANlHCT6Im+1BOH9zEa9QHKfj/AgMBAAGjYTBfMA4GA1UdDwEB/wQEAwIChDAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwEwDwYDVR0TAQH/BAUwAwEB/zAdBgNVHQ4EFgQUjE9q6Msb+fic6mSXmchL3NyMve8wDQYJKoZIhvcNAQELBQADggEBAHQT9pSkNm4tdZW3K3X+3RlfuhjDj8tU4rqNCUuI1eZ7RsVW7qBPg67NRb5mEXJb+CXOOCEpdCbxRvRXUd+CW6pQr4RayfLn7iVXfdDqCwJY5IoPo8ckmhmyJfy3OJt6YyhNAZI7HMW88Wafm09PnKg9jZ73o79evE5o9SF61/OtQbMicAj8zZhJcXPNuGuZKOLeQG3RKGp3XeIJKuNBHTAr49RfCSSQQavWR5bIaO/4JWW1wPJqYslyp0aniPSw8ElcT4f5i4cuD0zqLx6mJCR31jmNgOgb8WfIXgPrOMLnNZK/KhAgrAWqStbCXij1XY3G8U6m6m+572pTcOrkZJU="
+    }
+}
+service {
+    https {
+        api {
+            keys {
+                id admin {
+                    key "admin"
+                }
+            }
+        }
+        certificates {
+            ca-certificate "clab"
+            certificate "self"
+        }
+        listen-address "0.0.0.0"
+    }
+    ntp {
+        allow-client {
+            address "127.0.0.0/8"
+            address "169.254.0.0/16"
+            address "10.0.0.0/8"
+            address "172.16.0.0/12"
+            address "192.168.0.0/16"
+            address "::1/128"
+            address "fe80::/10"
+            address "fc00::/7"
+        }
+        server time1.vyos.net {
+        }
+        server time2.vyos.net {
+        }
+        server time3.vyos.net {
+        }
+        
+    }
+    ssh {
+        listen-address "0.0.0.0"
+    }
+}
+system {
+    config-management {
+        commit-revisions "100"
+    }
+    console {
+        device ttyS0 {
+            speed "115200"
+        }
+    }
+host-name vyos13
+    login {
+        user admin {
+            authentication {
+                plaintext-password "admin"
+            }
+        }
+    }
+    syslog {
+        global {
+            facility all {
+                level "info"
+            }
+            facility local7 {
+                level "debug"
+            }
+        }
+    }
+}
+
+// Warning: Do not remove the following line.
+// vyos-config-version: "bgp@5:broadcast-relay@1:cluster@2:config-management@1:conntrack@5:conntrack-sync@2:container@2:dhcp-relay@2:dhcp-server@11:dhcpv6-server@5:dns-dynamic@4:dns-forwarding@4:firewall@16:flow-accounting@1:https@6:ids@1:interfaces@33:ipoe-server@4:ipsec@13:isis@3:l2tp@9:lldp@2:mdns@1:monitoring@1:nat@8:nat66@3:ntp@3:openconnect@3:openvpn@4:ospf@2:pim@1:policy@8:pppoe-server@11:pptp@5:qos@2:quagga@11:reverse-proxy@1:rip@1:rpki@2:salt@1:snmp@3:ssh@2:sstp@6:system@27:vrf@3:vrrp@4:vyos-accel-ppp@2:wanloadbalance@3:webproxy@2"
+// Release version: 1.5-stream-2025-Q1
